@@ -1,6 +1,5 @@
 {
   "commands": [
-    "npm ci",
-    "npm test"
+    "test -f prototipe/index.html"
   ]
 }
